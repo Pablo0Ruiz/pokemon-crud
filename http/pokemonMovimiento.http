@@ -1,0 +1,21 @@
+
+
+DELETE http://localhost:3000/api/pokemonMovimiento/1 HTTP/1.1
+Content-Type: application/json
+
+{
+  "idMovimiento": 11,
+  "slot": 3
+}
+
+###
+
+PUT http://localhost:3000/api/pokemonMovimiento/1 HTTP/1.1
+Content-Type: application/json
+
+{
+  "idMovimiento": 11,
+  "slot": 3
+}
+
+

@@ -1,0 +1,22 @@
+
+
+GET http://localhost:3000/api/combate HTTP/1.1
+
+
+### 
+POST http://localhost:3000/api/combate HTTP/1.1
+Content-Type: application/json
+
+{
+  "oponente1": "Magnemite",
+  "oponente2": "Pikachu"
+}
+
+### 
+PUT http://localhost:3000/api/combate/3 HTTP/1.1
+Content-Type: application/json
+
+{
+  "ataque1": "Impactrueno",
+  "ataque2": "Chispa"
+}

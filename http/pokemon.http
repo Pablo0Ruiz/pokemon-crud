@@ -1,0 +1,122 @@
+GET http://localhost:3000/api/pokemon HTTP/1.1
+
+###
+
+GET http://localhost:3000/api/pokemon/1 HTTP/1.1
+
+###
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "Pikachu-001",
+    "nivel": 45,
+    "tipo": "electrico",
+    "ps_actuales": 35,
+    "ps_totales": 35,
+    "ataque_base": 55,
+    "defensa_base": 40,
+    "atq_esp_base": 50,
+    "def_esp_base": 50,
+    "velocidad_base": 90
+}
+
+###
+
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+  "nombre": "Magnemite-001",
+  "nivel": 30,
+  "tipo": "electrico",
+  "ps_actuales": 25,
+  "ps_totales": 25,
+  "ataque_base": 35,
+  "defensa_base": 70,
+  "atq_esp_base": 95,
+  "def_esp_base": 55,
+  "velocidad_base": 45
+}
+
+###
+
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+  "nombre": "Mawile-001",
+  "nivel": 15,
+  "tipo": "acero",
+  "ps_actuales": 50,
+  "ps_totales": 50,
+  "ataque_base": 85,
+  "defensa_base": 85,
+  "atq_esp_base": 55,
+  "def_esp_base": 55,
+  "velocidad_base": 50
+}
+###
+
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+  "nombre": "Empoleon-001",
+  "nivel": 27,
+  "tipo": "acero",
+  "ps_actuales": 84,
+  "ps_totales": 84,
+  "ataque_base": 86,
+  "defensa_base": 88,
+  "atq_esp_base": 111,
+  "def_esp_base": 101,
+  "velocidad_base": 60
+}
+###
+
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+  "nombre": "Emboar-001",
+  "nivel": 30,
+  "tipo": "fuego",
+  "ps_actuales": 110,
+  "ps_totales": 110,
+  "ataque_base": 123,
+  "defensa_base": 65,
+  "atq_esp_base": 100,
+  "def_esp_base": 65,
+  "velocidad_base": 65
+}
+###
+
+POST http://localhost:3000/api/pokemon HTTP/1.1
+Content-Type: application/json
+
+{
+  "nombre": "Typhlosion-001",
+  "nivel": 35,
+  "tipo": "fuego",
+  "ps_actuales": 78,
+  "ps_totales": 78,
+  "ataque_base": 84,
+  "defensa_base": 78,
+  "atq_esp_base": 109,
+  "def_esp_base": 85,
+  "velocidad_base": 100
+}
+
+
+
+### 
+PUT http://localhost:3000/api/pokemon/4 HTTP/1.1
+Content-Type: application/json
+
+{
+  "tipo": "acero"
+}
+
+### 
+DELETE http://localhost:3000/api/pokemon/1 HTTP/1.1
